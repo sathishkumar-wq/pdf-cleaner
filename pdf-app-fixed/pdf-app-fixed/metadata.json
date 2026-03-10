@@ -1,0 +1,5 @@
+{
+  "name": "Remix: PDF Unwanted Content Remover",
+  "description": "Enterprise-grade utility for the physical removal of content patterns from multi-thousand page PDFs. Built for pre-processing clean documents for OCR and LLM pipelines.",
+  "requestFramePermissions": []
+}
